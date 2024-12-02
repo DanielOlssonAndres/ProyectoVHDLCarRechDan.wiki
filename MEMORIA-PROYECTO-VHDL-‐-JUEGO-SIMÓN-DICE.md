@@ -1,4 +1,9 @@
-# MEMORIA PROYECTO VHDL - JUEGO SIMÓN DICE
+
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/f6b5f64d-e5cb-4dfa-86b7-0aefc389fa4c" alt="image" width="200px">
+</div>
+
 # ENTIDADES
 ## Entidad _controlador de nivel_ 
 La máquina de estados tiene 5 estados que representan los niveles (1 al 5), y avanza o se reinicia según las señales de entrada. 
