@@ -1,1 +1,7 @@
-Welcome to the ProyectoVHDLCarRechDan wiki!
+Proyecto desarrollado por:
+
+* Carlota Gutiérrez Alonso
+* Daniel Olsson Andrés
+* Marcos Rechina González
+
+
